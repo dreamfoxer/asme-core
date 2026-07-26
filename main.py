@@ -1,5 +1,5 @@
 from agents.codex_agent import CodexAgent
-from manger.manager import Manager
+from manager.manager import Manager
 
 def main():
     agent = CodexAgent()
